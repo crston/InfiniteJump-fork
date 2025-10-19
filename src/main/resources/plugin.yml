@@ -1,0 +1,12 @@
+name: InfiniteJump
+version: 20251016fork
+author: MrMicky
+description: The ultimate double jump / infinite jump plugin !
+website: https://www.spigotmc.org/resources/inifinitejump.51522/
+main: fr.mrmicky.infinitejump.InfiniteJump
+api-version: 1.13
+commands:
+  infinitejump:
+    description: Toggle infinite jump or reload the config
+    aliases: [ijump]
+    usage: /<command> [toggle [on|off] [player]|reload]

@@ -1,0 +1,28 @@
+Cooldown: 0
+
+Velocity: 2
+VelcocityUp: 1.5
+
+Sound:
+  Enable: true
+  Sound: ENTITY_BAT_TAKEOFF
+  Volume: 0.8
+  Pitch: 1.2
+
+Particles:
+  Enable: true
+  Particle: CRIT_MAGIC
+  Amount: 5
+
+Messages:
+  Activated: "&aMultiple jump activated"
+  Disabled: "&cMultiple jump disabled"
+
+RemoveFallDamages: true
+
+EnableOnJoin: true
+
+WorldsWhitelist: true
+
+Worlds:
+  - "hub"
